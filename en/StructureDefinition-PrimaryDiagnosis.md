@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-PrimaryDiagnosis.
   "name" : "PrimaryDiagnosis",
   "title" : "Primary Diagnosis",
   "status" : "draft",
-  "date" : "2026-10-22T11:42:36+00:00",
+  "date" : "2026-11-27T14:59:32+00:00",
   "publisher" : "CCE",
   "contact" : [{
     "name" : "CCE",

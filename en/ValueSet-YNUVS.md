@@ -29,7 +29,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "name" : "YNUVS",
   "title" : "YNU VS",
   "status" : "draft",
-  "date" : "2026-10-22T11:42:36+00:00",
+  "date" : "2026-11-27T14:59:32+00:00",
   "publisher" : "CCE",
   "contact" : [{
     "name" : "CCE",

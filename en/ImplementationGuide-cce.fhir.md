@@ -14,7 +14,7 @@
   "name" : "CCEFHIRIG",
   "title" : "CCE FHIR Implementation Guide",
   "status" : "draft",
-  "date" : "2026-10-22T11:42:36+00:00",
+  "date" : "2026-11-27T14:59:32+00:00",
   "publisher" : "CCE",
   "contact" : [{
     "name" : "CCE",
@@ -34,7 +34,7 @@
     }],
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.4.0"
+    "version" : "7.5.0"
   },
   {
     "id" : "hl7ext",
@@ -44,7 +44,7 @@
     }],
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.1"
   },
   {
     "id" : "de_basisprofil_r4",
@@ -111,6 +111,28 @@
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueString" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueString" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -401,6 +423,28 @@
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -711,7 +755,7 @@
         "reference" : "CodeSystem/GeneticVariantCS"
       },
       "name" : "Genetic Variant CS",
-      "description" : "VitalStatus",
+      "description" : "Genetic Variant",
       "exampleBoolean" : false
     },
     {
@@ -1824,7 +1868,7 @@
         "reference" : "CodeSystem/VitalStatusCS"
       },
       "name" : "Vital Status CS",
-      "description" : "VitalStatus",
+      "description" : "Vital Status",
       "exampleBoolean" : false
     },
     {

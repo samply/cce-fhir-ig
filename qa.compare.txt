@@ -1,7 +1,7 @@
 CCEFHIRIG : Validation Results
 =========================================
 
-err = 165, warn = 170, info = 23
+err = 173, warn = 171, info = 23
 $--
 Generated $--. FHIR version $-- for cce.fhir#$-- (canonical = https://www.cancercoreeurope.eu/fhir)
  Build Errors : 1 / 13 / 1
@@ -35,7 +35,7 @@ Generated $--. FHIR version $-- for cce.fhir#$-- (canonical = https://www.cancer
  /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/CodeSystem-VitalStatusCS : 2 / 2 / 1
  /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/CodeSystem-YNUCS : 2 / 2 / 1
  /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/Condition-Condition-id-115 : 0 / 3 / 2
- /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/ImplementationGuide-cce.fhir : 2 / 2 / 2
+ /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/ImplementationGuide-cce.fhir : 10 / 3 / 2
  /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/MedicationStatement-SystemicTherapy-id-115 : 1 / 0 / 2
  /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/Patient-Patient-id-115 : 0 / 0 / 1
  /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/Procedure-Operation-id-115 : 0 / 0 / 2
@@ -254,6 +254,15 @@ WARNING: Condition/Condition-id-115: Condition.code.coding[0].system: A definiti
 WARNING: Condition/Condition-id-115: Condition.bodySite[0].coding[0].system: A definition for CodeSystem 'urn:oid:2.16.840.1.113883.6.43.1' version '31' could not be found, so the code cannot be validated. No versions of this code system are known
 INFORMATION: Condition/Condition-id-115: Condition.bodySite[0]: Reference to draft CodeSystem https://www.cancercoreeurope.eu/fhir/core/CodeSystem/TumorSiteLocationCS|0.6.4
 == fsh-generated/resources/ImplementationGuide-cce.fhir.json ==
+WARNING: /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/ImplementationGuide-cce.fhir: Unknown Parameters: [path-image-source=input/images-source, path-image-source=template/images-source]
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[5].extension[0].value.ofType(string): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[5].extension[0].value.ofType(string): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2')
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[6].extension[0].value.ofType(string): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[6].extension[0].value.ofType(string): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2')
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[34].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[34].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2')
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[35].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'
+ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.definition.extension[35].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.1.2')
 ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.dependsOn[2]: The URL should refer directly to the ImplementationGuide resource (e.g. include '/ImplementationGuide/')
 WARNING: ImplementationGuide/cce.fhir: ImplementationGuide.dependsOn[2]: The canonical URL https://simplifier.net/packages/de.basisprofil.r4/1.5.4 doesn't point to an actual ImplementationGuide resource
 ERROR: ImplementationGuide/cce.fhir: ImplementationGuide.dependsOn[3]: The URL should refer directly to the ImplementationGuide resource (e.g. include '/ImplementationGuide/')
@@ -274,7 +283,7 @@ WARNING: Specimen/Specimen-id-115: Specimen.collection.bodySite.coding[0].system
 == fsh-generated/resources/StructureDefinition-Histology.json ==
 ERROR: StructureDefinition.where(url = 'https://www.cancercoreeurope.eu/fhir/StructureDefinition/cce-core-Observation-Histology'): Conformance resource /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/StructureDefinition-Histology.json - the canonical URL (https://www.cancercoreeurope.eu/fhir/StructureDefinition/Histology) does not match the URL (https://www.cancercoreeurope.eu/fhir/StructureDefinition/cce-core-Observation-Histology). Use the special-url parameter if you really mean for it not to match
 ERROR: StructureDefinition.url: Resource id/url mismatch: Histology/https://www.cancercoreeurope.eu/fhir/StructureDefinition/cce-core-Observation-Histology
-INFORMATION: StructureDefinition/Histology: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.3.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/Histology: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 INFORMATION: Resource: The resource StructureDefinition/Histology could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 WARNING: StructureDefinition.where(url = 'https://www.cancercoreeurope.eu/fhir/StructureDefinition/cce-core-Observation-Histology'): The Implementation Guide contains no examples for this profile
 ERROR: /home/runner/work/cce-fhir-ig/cce-fhir-ig/fsh-generated/resources/StructureDefinition-Histology: URL Mismatch https://www.cancercoreeurope.eu/fhir/StructureDefinition/Histology vs https://www.cancercoreeurope.eu/fhir/StructureDefinition/cce-core-Observation-Histology

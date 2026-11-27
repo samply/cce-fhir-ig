@@ -5,7 +5,11 @@ window.artifactsTableData = {
       "category":    "Category",
       "useGrouping": "Use grouping",
       "clearAll":      "Clear all",
-      "linkToSection": "Link to this section"
+      "linkToSection": "Link to this section",
+      "headings":      "Headings",
+      "headingsFull":  "Full",
+      "headingsTitle": "Title",
+      "headingsNone":  "None"
     },
     "groupDescriptions": {
       "-str-profile": "<p>These define constraints on FHIR resources for systems conforming to this implementation guide.</p>\n"
@@ -59,7 +63,7 @@ window.artifactsTableData = {
       { "p":3, "gid":"-term-valueset", "g":"Terminology: Value Sets", "n":"Vital Status VS", "i":"VitalStatusVS", "t":"ValueSet", "u":"ValueSet-VitalStatusVS.html", "r":"ValueSet/VitalStatusVS", "d":"<p>VitalStatus</p>" },
       { "p":3, "gid":"-term-valueset", "g":"Terminology: Value Sets", "n":"YNU VS", "i":"YNUVS", "t":"ValueSet", "u":"ValueSet-YNUVS.html", "r":"ValueSet/YNUVS", "d":"<p>Yes / No / Unknown</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Diagnostic Confirmation CS", "i":"DiagnosticConfirmationCS", "t":"CodeSystem", "u":"CodeSystem-DiagnosticConfirmationCS.html", "r":"CodeSystem/DiagnosticConfirmationCS", "d":"<p>Diagnostic backup</p>" },
-      { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Genetic Variant CS", "i":"GeneticVariantCS", "t":"CodeSystem", "u":"CodeSystem-GeneticVariantCS.html", "r":"CodeSystem/GeneticVariantCS", "d":"<p>VitalStatus</p>" },
+      { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Genetic Variant CS", "i":"GeneticVariantCS", "t":"CodeSystem", "u":"CodeSystem-GeneticVariantCS.html", "r":"CodeSystem/GeneticVariantCS", "d":"<p>Genetic Variant</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Grading CS", "i":"GradingCS", "t":"CodeSystem", "u":"CodeSystem-GradingCS.html", "r":"CodeSystem/GradingCS", "d":"<p>Grading (degree of differentiation of the tumor)</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"ICD Version CS", "i":"ICDVersionCS", "t":"CodeSystem", "u":"CodeSystem-ICDVersionCS.html", "r":"CodeSystem/ICDVersionCS", "d":"<p>Version of the ICD-10-GM</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"ICDO Version CS", "i":"ICDOVersionCS", "t":"CodeSystem", "u":"CodeSystem-ICDOVersionCS.html", "r":"CodeSystem/ICDOVersionCS", "d":"<p>ICD-O-3 Version</p>" },
@@ -85,7 +89,7 @@ window.artifactsTableData = {
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"TNMy Symbol CS", "i":"TNMySymbolCS", "t":"CodeSystem", "u":"CodeSystem-TNMySymbolCS.html", "r":"CodeSystem/TNMySymbolCS", "d":"<p>TNM y-Symbol</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Tumor Site Location CS", "i":"TumorSiteLocationCS", "t":"CodeSystem", "u":"CodeSystem-TumorSiteLocationCS.html", "r":"CodeSystem/TumorSiteLocationCS", "d":"<p>Lateral location of the tumor</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"UICC Stage CS", "i":"UICCStageCS", "t":"CodeSystem", "u":"CodeSystem-UICCStageCS.html", "r":"CodeSystem/UICCStageCS", "d":"<p>UICC Stage</p>" },
-      { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Vital Status CS", "i":"VitalStatusCS", "t":"CodeSystem", "u":"CodeSystem-VitalStatusCS.html", "r":"CodeSystem/VitalStatusCS", "d":"<p>VitalStatus</p>" },
+      { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"Vital Status CS", "i":"VitalStatusCS", "t":"CodeSystem", "u":"CodeSystem-VitalStatusCS.html", "r":"CodeSystem/VitalStatusCS", "d":"<p>Vital Status</p>" },
       { "p":4, "gid":"-term-codesystem", "g":"Terminology: Code Systems", "n":"YNU CS", "i":"YNUCS", "t":"CodeSystem", "u":"CodeSystem-YNUCS.html", "r":"CodeSystem/YNUCS", "d":"<p>Yes / No / Unknown</p>" },
       { "p":5, "gid":"-ex-example", "g":"Example: Example Instances", "n":"Condition-id-115", "i":"Condition-id-115", "t":"Condition", "u":"Condition-Condition-id-115.html", "r":"Condition/Condition-id-115", "d":"" },
       { "p":5, "gid":"-ex-example", "g":"Example: Example Instances", "n":"Operation-id-115", "i":"Operation-id-115", "t":"Procedure", "u":"Procedure-Operation-id-115.html", "r":"Procedure/Operation-id-115", "d":"" },

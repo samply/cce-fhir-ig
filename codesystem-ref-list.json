@@ -50,7 +50,7 @@
     "status" : "draft",
     "name" : "GeneticVariantCS",
     "title" : "Genetic Variant CS",
-    "description" : "VitalStatus",
+    "description" : "Genetic Variant",
     "uses" : {
     },
     "ValueSet-GeneticVariantVS.html" : "Genetic Variant VS"
@@ -336,7 +336,7 @@
     "status" : "draft",
     "name" : "VitalStatusCS",
     "title" : "Vital Status CS",
-    "description" : "VitalStatus",
+    "description" : "Vital Status",
     "uses" : {
     },
     "ValueSet-VitalStatusVS.html" : "Vital Status VS"

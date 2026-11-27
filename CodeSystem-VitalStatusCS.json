@@ -10,7 +10,7 @@
   "name" : "VitalStatusCS",
   "title" : "Vital Status CS",
   "status" : "draft",
-  "date" : "2026-10-22T11:42:36+00:00",
+  "date" : "2026-11-27T14:59:32+00:00",
   "publisher" : "CCE",
   "contact" : [{
     "name" : "CCE",
@@ -19,7 +19,7 @@
       "value" : "https://www.cancercoreeurope.eu"
     }]
   }],
-  "description" : "VitalStatus",
+  "description" : "Vital Status",
   "caseSensitive" : true,
   "compositional" : false,
   "content" : "complete",

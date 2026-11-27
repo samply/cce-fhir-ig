@@ -31,7 +31,7 @@ No Expansion for this valueset (Unknown Code System)
   "name" : "GeneNomenclatureVS",
   "title" : "Gene Nomenclature VS",
   "status" : "draft",
-  "date" : "2026-10-22T11:42:36+00:00",
+  "date" : "2026-11-27T14:59:32+00:00",
   "publisher" : "CCE",
   "contact" : [{
     "name" : "CCE",

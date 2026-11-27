@@ -13,7 +13,7 @@
     "status" : "draft",
     "name" : "GeneticVariantCS",
     "title" : "Genetic Variant CS",
-    "description" : "VitalStatus"
+    "description" : "Genetic Variant"
   },
   {
     "url" : "https://www.cancercoreeurope.eu/fhir/core/CodeSystem/GradingCS",
@@ -221,7 +221,7 @@
     "status" : "draft",
     "name" : "VitalStatusCS",
     "title" : "Vital Status CS",
-    "description" : "VitalStatus"
+    "description" : "Vital Status"
   },
   {
     "url" : "https://www.cancercoreeurope.eu/fhir/core/CodeSystem/YNUCS",

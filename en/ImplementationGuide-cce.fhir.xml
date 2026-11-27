@@ -11,7 +11,7 @@
   <name value="CCEFHIRIG"/>
   <title value="CCE FHIR Implementation Guide"/>
   <status value="draft"/>
-  <date value="2026-10-22T11:42:36+00:00"/>
+  <date value="2026-11-27T14:59:32+00:00"/>
   <publisher value="CCE"/>
   <contact>
     <name value="CCE"/>
@@ -29,7 +29,7 @@
     </extension>
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.4.0"/>
+    <version value="7.5.0"/>
   </dependsOn>
   <dependsOn id="hl7ext">
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
@@ -37,7 +37,7 @@
     </extension>
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.3.0"/>
+    <version value="5.4.1"/>
   </dependsOn>
   <dependsOn id="de_basisprofil_r4">
     <uri value="https://simplifier.net/packages/de.basisprofil.r4/1.5.4"/>
@@ -88,6 +88,22 @@
       </extension>
       <extension url="value">
         <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueString value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueString value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -299,6 +315,22 @@
       </extension>
       <extension url="value">
         <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -520,7 +552,7 @@
         <reference value="CodeSystem/GeneticVariantCS"/>
       </reference>
       <name value="Genetic Variant CS"/>
-      <description value="VitalStatus"/>
+      <description value="Genetic Variant"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1283,7 +1315,7 @@
         <reference value="CodeSystem/VitalStatusCS"/>
       </reference>
       <name value="Vital Status CS"/>
-      <description value="VitalStatus"/>
+      <description value="Vital Status"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

@@ -1,6 +1,6 @@
 URL,Version,Status,OIDs,Name,Title,Description,Used
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/DiagnosticConfirmationCS,0.6.4,draft,,DiagnosticConfirmationCS,Diagnostic Confirmation CS,"Diagnostic backup",
-https://www.cancercoreeurope.eu/fhir/core/CodeSystem/GeneticVariantCS,0.6.4,draft,,GeneticVariantCS,Genetic Variant CS,"VitalStatus",
+https://www.cancercoreeurope.eu/fhir/core/CodeSystem/GeneticVariantCS,0.6.4,draft,,GeneticVariantCS,Genetic Variant CS,"Genetic Variant",
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/GradingCS,0.6.4,draft,,GradingCS,Grading CS,"Grading (degree of differentiation of the tumor)",
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/ICDOVersionCS,0.6.4,draft,,ICDOVersionCS,ICDO Version CS,"ICD-O-3 Version",
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/ICDVersionCS,0.6.4,draft,,ICDVersionCS,ICD Version CS,"Version of the ICD-10-GM",
@@ -26,5 +26,5 @@ https://www.cancercoreeurope.eu/fhir/core/CodeSystem/TNMrSymbolCS,0.6.4,draft,,T
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/TNMySymbolCS,0.6.4,draft,,TNMySymbolCS,TNMy Symbol CS,"TNM y-Symbol",
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/TumorSiteLocationCS,0.6.4,draft,,TumorSiteLocationCS,Tumor Site Location CS,"Lateral location of the tumor",
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/UICCStageCS,0.6.4,draft,,UICCStageCS,UICC Stage CS,"UICC Stage",
-https://www.cancercoreeurope.eu/fhir/core/CodeSystem/VitalStatusCS,0.6.4,draft,,VitalStatusCS,Vital Status CS,"VitalStatus",
+https://www.cancercoreeurope.eu/fhir/core/CodeSystem/VitalStatusCS,0.6.4,draft,,VitalStatusCS,Vital Status CS,"Vital Status",
 https://www.cancercoreeurope.eu/fhir/core/CodeSystem/YNUCS,0.6.4,draft,,YNUCS,YNU CS,"Yes / No / Unknown",
