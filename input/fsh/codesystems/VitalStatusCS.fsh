@@ -1,7 +1,7 @@
 CodeSystem: VitalStatusCS
 Id: VitalStatusCS
 Title: "Vital Status CS"
-Description: "VitalStatus"
+Description: "Vital Status"
 * insert CCECoreArtifactMetadata(CodeSystem,VitalStatusCS)
 * ^caseSensitive = true
 * ^compositional = false

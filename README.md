@@ -126,6 +126,7 @@ git tag -a v0.6.0 -m "Release 0.6.0" && git push origin v0.6.0
 | v0.6.1 | cce-fhir-ig-bundle-v0.6.1.zip | `release/0.6.1` | 18-Sep-2026 |  |
 | v0.6.2 | cce-fhir-ig-bundle-v0.6.2.zip | `release/0.6.2` | 21-Sep-2026 |  |
 | v0.6.3 | cce-fhir-ig-bundle-v0.6.3.zip | `release/0.6.3` | 21-Sep-2026 |  |
+| v0.6.4 | cce-fhir-ig-bundle-v0.6.4.zip | `release/0.6.4` | 22-Oct-2026 |  |
 
 ## Publishing to Simplifier
 

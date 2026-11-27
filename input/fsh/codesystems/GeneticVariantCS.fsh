@@ -1,7 +1,7 @@
 CodeSystem: GeneticVariantCS
 Id: GeneticVariantCS
 Title: "Genetic Variant CS"
-Description: "VitalStatus"
+Description: "Genetic Variant"
 * insert CCECoreArtifactMetadata(CodeSystem,GeneticVariantCS)
 * ^caseSensitive = true
 * ^compositional = false
