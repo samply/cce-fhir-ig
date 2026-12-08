@@ -3,7 +3,7 @@ InstanceOf: MedicationStatement
 Usage: #example
 * status = #active
 * category = SYSTTherapyTypeCS#HO
-* medicationReference = Reference(medicine)
+* medicationReference.display = "medicine"
 * subject = Reference(Patient-id-115)
 * effectivePeriod.start = "2021-06-12"
 * effectivePeriod.end = "2021-06-21"
