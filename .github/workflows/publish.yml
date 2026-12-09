@@ -14,7 +14,11 @@ jobs:
   build-and-publish:
     runs-on: ubuntu-latest
     env:
-      IG_PUBLISHER_VERSION: 3.0.10
+      # 3.0.10 regression: its CSP change drops the inline `langs=["en"]` from the
+      # language redirect stubs, but the template's lang-redirects.js still expects
+      # that global — every root-level page (index.html, artifacts.html, ...) becomes
+      # a dead end. Re-bump once the publisher ships a fix.
+      IG_PUBLISHER_VERSION: 3.0.9
       SUSHI_VERSION: 3.21.1
 
     steps:
