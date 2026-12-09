@@ -4,6 +4,7 @@ on:
   push:
     branches: [ main ]
     tags: [ 'v*' ]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -13,8 +14,8 @@ jobs:
   build-and-publish:
     runs-on: ubuntu-latest
     env:
-      IG_PUBLISHER_VERSION: 2.3.4
-      SUSHI_VERSION: 3.20.1
+      IG_PUBLISHER_VERSION: 3.0.10
+      SUSHI_VERSION: 3.21.1
 
     steps:
       # Checkout repo
@@ -25,7 +26,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
 
       # Install SUSHI
       - name: Install SUSHI
@@ -84,6 +85,15 @@ jobs:
       # Validate package
       - name: Validate package
         run: java -jar validator.jar -version 4.0.1 -ig output/package.tgz
+
+      # PR builds only: upload the rendered IG so reviewers who don't know FSH
+      # can read it (Checks tab > Artifacts; unzip, then open index.html / qa.html)
+      - name: Upload IG preview artifact
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ig-preview-pr-${{ github.event.pull_request.number }}
+          path: output/
 
       # Package the validator, IG package, and validation helpers into a single release archive
       - name: Create release archive
